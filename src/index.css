@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+
+
+
+/* No custom variant needed - use built-in dark: */
+@theme {
+  --color-brand: #3b82f6;
+}
